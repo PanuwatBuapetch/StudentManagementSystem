@@ -1,0 +1,12 @@
+E:\Student Management System\StudentManagementSystem.Model\obj\Debug\net9.0\StudentManagementSystem.Model.GeneratedMSBuildEditorConfig.editorconfig
+E:\Student Management System\StudentManagementSystem.Model\obj\Debug\net9.0\StudentManagementSystem.Model.AssemblyInfoInputs.cache
+E:\Student Management System\StudentManagementSystem.Model\obj\Debug\net9.0\StudentManagementSystem.Model.AssemblyInfo.cs
+E:\Student Management System\StudentManagementSystem.Model\obj\Debug\net9.0\StudentManagementSystem.Model.csproj.CoreCompileInputs.cache
+E:\Student Management System\StudentManagementSystem.Model\obj\Debug\net9.0\StudentManagementSystem.Model.csproj.AssemblyReference.cache
+E:\Student Management System\StudentManagementSystem.Model\bin\Debug\net9.0\StudentManagementSystem.Model.deps.json
+E:\Student Management System\StudentManagementSystem.Model\bin\Debug\net9.0\StudentManagementSystem.Model.dll
+E:\Student Management System\StudentManagementSystem.Model\bin\Debug\net9.0\StudentManagementSystem.Model.pdb
+E:\Student Management System\StudentManagementSystem.Model\obj\Debug\net9.0\StudentManagementSystem.Model.dll
+E:\Student Management System\StudentManagementSystem.Model\obj\Debug\net9.0\refint\StudentManagementSystem.Model.dll
+E:\Student Management System\StudentManagementSystem.Model\obj\Debug\net9.0\StudentManagementSystem.Model.pdb
+E:\Student Management System\StudentManagementSystem.Model\obj\Debug\net9.0\ref\StudentManagementSystem.Model.dll

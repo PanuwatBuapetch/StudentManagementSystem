@@ -1,0 +1,127 @@
+﻿@page "/reports"
+@using StudentManagementSystem.DataModels
+@using StudentManagementSystem.Web.Service
+@using System.Globalization
+
+<h3 class="mb-4">📄 รายงานระบบสารสนเทศนักศึกษา</h3>
+
+<div class="card mb-4">
+    <div class="card-header bg-primary text-white">
+        สรุปข้อมูลภาพรวม
+    </div>
+    <div class="card-body">
+        <div class="row text-center">
+            <div class="col-md-4">
+                <h6>จำนวนนักศึกษาทั้งหมด</h6>
+                <h3 class="text-primary">@TotalStudents</h3>
+            </div>
+            <div class="col-md-4">
+                <h6>จำนวนสาขา</h6>
+                <h3 class="text-success">@TotalMajors</h3>
+            </div>
+            <div class="col-md-4">
+                <h6>GPA เฉลี่ย</h6>
+                <h3 class="text-warning">@AverageGpa</h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card mb-4">
+    <div class="card-header bg-secondary text-white">
+        รายงานนักศึกษาแยกตามสาขา
+    </div>
+    <div class="card-body">
+        <table class="table table-bordered table-striped">
+            <thead class="table-light">
+                <tr>
+                    <th>สาขา</th>
+                    <th class="text-center">จำนวนนักศึกษา</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in StudentByMajor)
+                {
+                    <tr>
+                        <td>@item.Major</td>
+                        <td class="text-center">@item.Count</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header bg-info text-white">
+        รายชื่อนักศึกษาทั้งหมด
+    </div>
+    <div class="card-body">
+        <table class="table table-sm table-hover">
+            <thead>
+                <tr>
+                    <th>รหัส</th>
+                    <th>ชื่อ</th>
+                    <th>สาขา</th>
+                    <th>GPA</th>
+                    <th>วันที่เพิ่ม</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var s in Students)
+                {
+                    <tr>
+                        <td>@s.Studentid</td>
+                        <td>@s.Name</td>
+                        <td>@s.Major</td>
+                        <td>@s.Gpa?.ToString("F2")</td>
+                        <td>@s.Createdat.ToString("yyyy-MM-dd HH:mm", CultureInfo.InvariantCulture)</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@code {
+    [Inject] StudentService StudentService { get; set; }
+
+    int TotalStudents;
+    int TotalMajors;
+    string AverageGpa = "0.00";
+
+    List<Student> Students = new();
+
+    List<MajorReport> StudentByMajor = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        Students = await StudentService.GetAllStudent();
+
+        TotalStudents = Students.Count;
+        TotalMajors = Students.Select(s => s.Major).Distinct().Count();
+
+        if (Students.Any(s => s.Gpa.HasValue))
+        {
+            AverageGpa = Students
+                .Where(s => s.Gpa.HasValue)
+                .Average(s => s.Gpa.Value)
+                .ToString("F2");
+        }
+
+        StudentByMajor = Students
+            .GroupBy(s => s.Major)
+            .Select(g => new MajorReport
+            {
+                Major = g.Key,
+                Count = g.Count()
+            })
+            .ToList();
+    }
+
+    class MajorReport
+    {
+        public string Major { get; set; }
+        public int Count { get; set; }
+    }
+}

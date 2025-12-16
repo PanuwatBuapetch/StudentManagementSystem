@@ -1,0 +1,15 @@
+E:\Student Management System\StudentManagementSystem.Backend\obj\Debug\net9.0\StudentManagementSystem.Backend.csproj.AssemblyReference.cache
+E:\Student Management System\StudentManagementSystem.Backend\obj\Debug\net9.0\StudentManagementSystem.Backend.GeneratedMSBuildEditorConfig.editorconfig
+E:\Student Management System\StudentManagementSystem.Backend\obj\Debug\net9.0\StudentManagementSystem.Backend.AssemblyInfoInputs.cache
+E:\Student Management System\StudentManagementSystem.Backend\obj\Debug\net9.0\StudentManagementSystem.Backend.AssemblyInfo.cs
+E:\Student Management System\StudentManagementSystem.Backend\obj\Debug\net9.0\StudentManagementSystem.Backend.csproj.CoreCompileInputs.cache
+E:\Student Management System\StudentManagementSystem.Backend\bin\Debug\net9.0\StudentManagementSystem.Backend.deps.json
+E:\Student Management System\StudentManagementSystem.Backend\bin\Debug\net9.0\StudentManagementSystem.Backend.dll
+E:\Student Management System\StudentManagementSystem.Backend\bin\Debug\net9.0\StudentManagementSystem.Backend.pdb
+E:\Student Management System\StudentManagementSystem.Backend\bin\Debug\net9.0\StudentManagementSystem.Model.dll
+E:\Student Management System\StudentManagementSystem.Backend\bin\Debug\net9.0\StudentManagementSystem.Model.pdb
+E:\Student Management System\StudentManagementSystem.Backend\obj\Debug\net9.0\StudentM.70BCAD05.Up2Date
+E:\Student Management System\StudentManagementSystem.Backend\obj\Debug\net9.0\StudentManagementSystem.Backend.dll
+E:\Student Management System\StudentManagementSystem.Backend\obj\Debug\net9.0\refint\StudentManagementSystem.Backend.dll
+E:\Student Management System\StudentManagementSystem.Backend\obj\Debug\net9.0\StudentManagementSystem.Backend.pdb
+E:\Student Management System\StudentManagementSystem.Backend\obj\Debug\net9.0\ref\StudentManagementSystem.Backend.dll

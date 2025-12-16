@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Student Management System\\StudentManagementSystem.Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|e:\\student management system\\studentmanagementsystem.web\\components\\pages\\students\\students.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|solutionrelative:components\\pages\\students\\students.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|e:\\student management system\\studentmanagementsystem.web\\components\\pages\\reports\\reports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|solutionrelative:components\\pages\\reports\\reports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|e:\\student management system\\studentmanagementsystem.web\\components\\pages\\students\\studentcreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|solutionrelative:components\\pages\\students\\studentcreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|e:\\student management system\\studentmanagementsystem.web\\components\\pages\\dashborad\\dashborad.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|solutionrelative:components\\pages\\dashborad\\dashborad.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|e:\\student management system\\studentmanagementsystem.web\\service\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|solutionrelative:service\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2034E1F7-2B8A-42BB-ADC8-011608FFE189}|..\\StudentManagementSystem.Backend\\StudentManagementSystem.Backend.csproj|e:\\student management system\\studentmanagementsystem.backend\\service\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B57791DF-F8E1-41F6-8BE6-09021089CC33}|..\\StudentManagementSystem.Model\\StudentManagementSystem.Model.csproj|e:\\student management system\\studentmanagementsystem.model\\data\\studentexampracticecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B57791DF-F8E1-41F6-8BE6-09021089CC33}|..\\StudentManagementSystem.Model\\StudentManagementSystem.Model.csproj|e:\\student management system\\studentmanagementsystem.model\\datamodels\\studentlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B57791DF-F8E1-41F6-8BE6-09021089CC33}|..\\StudentManagementSystem.Model\\StudentManagementSystem.Model.csproj|e:\\student management system\\studentmanagementsystem.model\\datamodels\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|e:\\student management system\\studentmanagementsystem.web\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0550C4BD-0E16-472C-8AD0-65F9ED6314F1}|StudentManagementSystem.Web.csproj|solutionrelative:components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\HRMS\\BackEnd\\Service\\ServiceDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Students.razor",
+              "DocumentMoniker": "E:\\Student Management System\\StudentManagementSystem.Web\\Components\\Pages\\Students\\Students.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Students\\Students.razor",
+              "ToolTip": "E:\\Student Management System\\StudentManagementSystem.Web\\Components\\Pages\\Students\\Students.razor",
+              "RelativeToolTip": "Components\\Pages\\Students\\Students.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T07:42:36.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentCreate.razor",
+              "DocumentMoniker": "E:\\Student Management System\\StudentManagementSystem.Web\\Components\\Pages\\Students\\StudentCreate.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Students\\StudentCreate.razor",
+              "ToolTip": "E:\\Student Management System\\StudentManagementSystem.Web\\Components\\Pages\\Students\\StudentCreate.razor",
+              "RelativeToolTip": "Components\\Pages\\Students\\StudentCreate.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T07:42:19.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Reports.razor",
+              "DocumentMoniker": "E:\\Student Management System\\StudentManagementSystem.Web\\Components\\Pages\\Reports\\Reports.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Reports\\Reports.razor",
+              "ToolTip": "E:\\Student Management System\\StudentManagementSystem.Web\\Components\\Pages\\Reports\\Reports.razor",
+              "RelativeToolTip": "Components\\Pages\\Reports\\Reports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T07:42:02.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashborad.razor",
+              "DocumentMoniker": "E:\\Student Management System\\StudentManagementSystem.Web\\Components\\Pages\\Dashborad\\Dashborad.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Dashborad\\Dashborad.razor",
+              "ToolTip": "E:\\Student Management System\\StudentManagementSystem.Web\\Components\\Pages\\Dashborad\\Dashborad.razor",
+              "RelativeToolTip": "Components\\Pages\\Dashborad\\Dashborad.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T07:41:46.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "E:\\Student Management System\\StudentManagementSystem.Web\\Service\\StudentService.cs",
+              "RelativeDocumentMoniker": "Service\\StudentService.cs",
+              "ToolTip": "E:\\Student Management System\\StudentManagementSystem.Web\\Service\\StudentService.cs",
+              "RelativeToolTip": "Service\\StudentService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAewGgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:41:07.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "E:\\Student Management System\\StudentManagementSystem.Backend\\Service\\StudentService.cs",
+              "RelativeDocumentMoniker": "..\\StudentManagementSystem.Backend\\Service\\StudentService.cs",
+              "ToolTip": "E:\\Student Management System\\StudentManagementSystem.Backend\\Service\\StudentService.cs",
+              "RelativeToolTip": "..\\StudentManagementSystem.Backend\\Service\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:40:11.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\Student Management System\\StudentManagementSystem.Model\\DataModels\\Student.cs",
+              "RelativeDocumentMoniker": "..\\StudentManagementSystem.Model\\DataModels\\Student.cs",
+              "ToolTip": "E:\\Student Management System\\StudentManagementSystem.Model\\DataModels\\Student.cs",
+              "RelativeToolTip": "..\\StudentManagementSystem.Model\\DataModels\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:35:37.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Studentlog.cs",
+              "DocumentMoniker": "E:\\Student Management System\\StudentManagementSystem.Model\\DataModels\\Studentlog.cs",
+              "RelativeDocumentMoniker": "..\\StudentManagementSystem.Model\\DataModels\\Studentlog.cs",
+              "ToolTip": "E:\\Student Management System\\StudentManagementSystem.Model\\DataModels\\Studentlog.cs",
+              "RelativeToolTip": "..\\StudentManagementSystem.Model\\DataModels\\Studentlog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:34:49.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentExamPracticeContext.cs",
+              "DocumentMoniker": "E:\\Student Management System\\StudentManagementSystem.Model\\Data\\StudentExamPracticeContext.cs",
+              "RelativeDocumentMoniker": "..\\StudentManagementSystem.Model\\Data\\StudentExamPracticeContext.cs",
+              "ToolTip": "E:\\Student Management System\\StudentManagementSystem.Model\\Data\\StudentExamPracticeContext.cs",
+              "RelativeToolTip": "..\\StudentManagementSystem.Model\\Data\\StudentExamPracticeContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:31:47.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "E:\\Student Management System\\StudentManagementSystem.Web\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "Components\\Routes.razor",
+              "ToolTip": "E:\\Student Management System\\StudentManagementSystem.Web\\Components\\Routes.razor",
+              "RelativeToolTip": "Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T05:45:44.235Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "25679058-9d4b-48de-ab4e-92085dd951b8",
+        "Display": 0,
+        "X": 1051,
+        "Y": 255,
+        "Width": 1830,
+        "Height": 1094,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServiceDb.cs",
+              "DocumentMoniker": "E:\\HRMS\\BackEnd\\Service\\ServiceDb.cs",
+              "RelativeDocumentMoniker": "..\\..\\HRMS\\BackEnd\\Service\\ServiceDb.cs",
+              "ToolTip": "E:\\HRMS\\BackEnd\\Service\\ServiceDb.cs",
+              "RelativeToolTip": "..\\..\\HRMS\\BackEnd\\Service\\ServiceDb.cs",
+              "ViewState": "AgIAAMQDAAAAAAAAAADwv6QDAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T05:50:10.968Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

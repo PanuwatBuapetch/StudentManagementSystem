@@ -1,0 +1,91 @@
+﻿@page "/"
+@using StudentManagementSystem.DataModels
+@using StudentManagementSystem.Web.Service
+
+<h3 class="mb-4">📊 Dashboard ระบบจัดการนักศึกษา</h3>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card shadow-sm mb-3">
+            <div class="card-body text-center">
+                <h6 class="text-muted">จำนวนนักศึกษาทั้งหมด</h6>
+                <h2 class="text-primary">@TotalStudents</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm mb-3">
+            <div class="card-body text-center">
+                <h6 class="text-muted">สาขาทั้งหมด</h6>
+                <h2 class="text-success">@TotalMajors</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm mb-3">
+            <div class="card-body text-center">
+                <h6 class="text-muted">GPA เฉลี่ย</h6>
+                <h2 class="text-warning">@AverageGpa</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<hr />
+
+<h5>📌 นักศึกษาที่เพิ่มล่าสุด</h5>
+
+<table class="table table-sm table-striped">
+    <thead>
+        <tr>
+            <th>ชื่อ</th>
+            <th>สาขา</th>
+            <th>GPA</th>
+            <th>วันที่เพิ่ม</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var s in LatestStudents)
+        {
+            <tr>
+                <td>@s.Name</td>
+                <td>@s.Major</td>
+                <td>@s.Gpa?.ToString("F2")</td>
+                <td>@s.Createdat.ToString("yyyy-MM-dd HH:mm")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    [Inject] StudentService StudentService { get; set; }
+
+    int TotalStudents;
+    int TotalMajors;
+    string AverageGpa = "0.00";
+
+    List<Student> LatestStudents = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        var students = await StudentService.GetAllStudent();
+
+        TotalStudents = students.Count;
+        TotalMajors = students.Select(s => s.Major).Distinct().Count();
+
+        if (students.Any(s => s.Gpa.HasValue))
+        {
+            AverageGpa = students
+                .Where(s => s.Gpa.HasValue)
+                .Average(s => s.Gpa.Value)
+                .ToString("F2");
+        }
+
+        LatestStudents = students
+            .OrderByDescending(s => s.Createdat)
+            .Take(5)
+            .ToList();
+    }
+}

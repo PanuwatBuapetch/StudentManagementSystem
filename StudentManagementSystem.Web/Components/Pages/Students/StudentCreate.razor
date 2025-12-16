@@ -1,0 +1,44 @@
+﻿@page "/students/create"
+@using StudentManagementSystem.DataModels
+@using StudentManagementSystem.Web.Service
+
+<h3>เพิ่มนักเรียน</h3>
+
+<EditForm Model="student"
+          FormName="CreateStudentForm"
+          OnValidSubmit="HandleSubmit">
+
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="mb-3">
+        <label>ชื่อ</label>
+        <InputText class="form-control" @bind-Value="student.Name" />
+    </div>
+
+    <div class="mb-3">
+        <label>สาขา</label>
+        <InputText class="form-control" @bind-Value="student.Major" />
+    </div>
+
+    <div class="mb-3">
+        <label>GPA</label>
+        <InputNumber class="form-control" @bind-Value="student.Gpa" />
+    </div>
+
+    <button type="submit" class="btn btn-success">บันทึก</button>
+</EditForm>
+
+@code {
+    [Inject] StudentService StudentService { get; set; }
+    [Inject] NavigationManager Nav { get; set; }
+
+    public Student student = new();
+    async Task HandleSubmit()
+    {
+        Console.WriteLine($"Name=[{student.Name}] Major=[{student.Major}]");
+
+        await StudentService.AddStudent(student);
+        Nav.NavigateTo("/students");
+    }
+}
